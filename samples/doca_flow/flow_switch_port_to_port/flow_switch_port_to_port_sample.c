@@ -277,7 +277,7 @@ doca_error_t flow_switch_ecpf_to_hpf(int nb_queues, struct flow_switch_ctx *ctx)
 		return DOCA_ERROR_BAD_STATE;
 	}
 
-	flow_wait_for_packets(15, print_ecpf_to_hpf_stats, NULL);
+	flow_wait_for_packets(600, print_ecpf_to_hpf_stats, NULL);
 
 	result = stop_doca_flow_ports(NB_PORTS, ports);
 	doca_flow_destroy();
