@@ -67,6 +67,7 @@ samples = [
 	'flow_srv6',
 	'flow_switch',
 	'flow_switch_control_pipe',
+	'flow_switch_port_to_port',
 	'flow_switch_roce_bth_header',
 	'flow_switch_rss',
 	'flow_switch_single',
